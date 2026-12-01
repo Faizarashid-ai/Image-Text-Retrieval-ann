@@ -1,5 +1,10 @@
 # Image-Text Retrieval on Flickr8k
 
+<a href="https://faizarashid-ai.github.io/Image-Text-Retrieval-ann/"><img src="assets/page_preview.png" alt="Preview of the interactive project page. Click to open it." width="100%"></a>
+
+**[Open the interactive project page](https://faizarashid-ai.github.io/Image-Text-Retrieval-ann/)** with the 3D results chart and a step-by-step view of how it works.
+
+
 A dual-encoder model that learns a shared embedding space for images and captions, so that a text query can retrieve matching images and an image can retrieve matching captions.
 
 ## Model
