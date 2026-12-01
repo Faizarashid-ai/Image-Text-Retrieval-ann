@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+flickr8k_data/
+*.pth
+*.zip
